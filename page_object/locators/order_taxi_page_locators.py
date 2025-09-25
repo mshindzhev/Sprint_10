@@ -11,7 +11,7 @@ class OrderTaxiPageLocators:
                           ".//*[@class='mode'][text()='Оптимальный']")
     TAB_NO_ACTIVE_MINE = (By.XPATH,
                              ".//*[@class='mode'][text()='Свой']")
-    BUTTON_ORDER_TAXI = (By.XPATH,
+    BUTTON_CALL_TAXI = (By.XPATH,
                              ".//*[text()='Вызвать такси']")
     TEXT_PRICE_OF_TRIP = (By.XPATH,
                              ".//*[@class='results-text']//*[@class='text']")
@@ -37,6 +37,18 @@ class OrderTaxiPageLocators:
                                          ".//*[@id='tariff-card-4']")
     POP_UP_DESCRIPTION_OF_FARE_GLOSSY = (By.XPATH,
                                          ".//*[@id='tariff-card-5']")
+    SUBTITLE_POP_UP_DESCRIPTION_OF_FARE_WORKER = (By.XPATH,
+                                         ".//*[@id='tariff-card-0']//*[@class='i-dPrefix']")
+    SUBTITLE_POP_UP_DESCRIPTION_OF_FARE_SLEEPY = (By.XPATH,
+                                         ".//*[@id='tariff-card-1']//*[@class='i-dPrefix']")
+    SUBTITLE_POP_UP_DESCRIPTION_OF_FARE_VACATION = (By.XPATH,
+                                           ".//*[@id='tariff-card-2']//*[@class='i-dPrefix']")
+    SUBTITLE_POP_UP_DESCRIPTION_OF_FARE_TALKATIVE = (By.XPATH,
+                                            ".//*[@id='tariff-card-3']//*[@class='i-dPrefix']")
+    SUBTITLE_POP_UP_DESCRIPTION_OF_FARE_COMFORT = (By.XPATH,
+                                          ".//*[@id='tariff-card-4']//*[@class='i-dPrefix']")
+    SUBTITLE_POP_UP_DESCRIPTION_OF_FARE_GLOSSY = (By.XPATH,
+                                         ".//*[@id='tariff-card-5']//*[@class='i-dPrefix']")
     CARD_OF_FARE_WORKER = (By.XPATH,
                            ".//*[@data-for='tariff-card-0']/..")
     CARD_OF_FARE_SLEEPY = (By.XPATH,
@@ -63,4 +75,27 @@ class OrderTaxiPageLocators:
                            ".//*[@class='smart-button-main']")
     BUTTON_OPEN_DROP_DOWN_REQUIREMENTS_FOR_ORDER = (By.XPATH,
                            ".//*[@class='reqs-arrow']")
+    TITLE_CAR_SEARCH = (By.XPATH,
+                           ".//*[@class='order-header-title']")
+    COUNTDOWN_TIMER = (By.XPATH,
+                           ".//*[@class='order-header-time']")
+    NUMBER_CAR = (By.XPATH,
+                       ".//*[@class='number']")
+    BUTTON_CLOSE_ORDER = (By.XPATH,
+                           ".//*[@style='transform: rotate(45deg);']")
+    BUTTON_DETAILS_ORDER = (By.XPATH,
+                          ".//*[@alt='burger']")
+    ICON_TARIFF = (By.XPATH,
+                          ".//*[@alt='Car']")
+    RATING_DRIVER = (By.XPATH,
+                          ".//*[@class='order-btn-rating']")
+    AVATAR_DRIVER = (By.XPATH,
+                     ".//*[@src='/static/media/bender.e90e5089.svg']")
+    NAME_DRIVER = (By.XPATH,
+                     "//div[@class='order-btn-group'][1]/div[2]")
+    COST_OF_ORDER_IN_DETAILS_CREATED_ORDER = (By.XPATH,
+                          "//div[@class='order-details-row'][.//img[@alt='Info']]//div[@class='o-d-sh']")
+    COST_OF_ORDER_IN_TARIFF = (By.XPATH,
+                          ".//*[@class='tcard active']//*[@class='tcard-price']")
+
 
